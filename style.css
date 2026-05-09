@@ -3,19 +3,19 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-    --bg:        #0e0f11;
-    --surface:   #181a1f;
-    --surface2:  #1f2128;
-    --border:    #2e3038;
-    --text:      #e8eaf0;
-    --muted:     #666b7a;
-    --gold:      #c9a84c;
-    --gold-dim:  #7a6130;
-    --gold-glow: rgba(201, 168, 76, 0.25);
-    --purple:    #9b59b6;
-    --purple-glow: rgba(155, 89, 182, 0.25);
-    --green:     #2ecc71;
-    --red:       #e74c3c;
+    --bg:        #f2f3f5;
+    --surface:   #ffffff;
+    --surface2:  #f7f8fa;
+    --border:    #e0e2e8;
+    --text:      #1a1c22;
+    --muted:     #8a90a0;
+    --gold:      #a07828;
+    --gold-dim:  #c9a84c;
+    --gold-glow: rgba(160, 120, 40, 0.18);
+    --purple:    #7b3fa8;
+    --purple-glow: rgba(123, 63, 168, 0.18);
+    --green:     #1a9e55;
+    --red:       #d63031;
     --radius:    10px;
     --radius-lg: 16px;
 }
@@ -29,8 +29,6 @@ body {
     flex-direction: column;
     align-items: center;
     padding: 24px 16px 60px;
-    background-image:
-        radial-gradient(ellipse 80% 40% at 50% -10%, rgba(201, 168, 76, 0.06), transparent);
 }
 
 /* ── タブ ── */
@@ -134,7 +132,8 @@ body {
 }
 
 .slot-row.done {
-    border-color: #1e4d35;
+    border-color: #5abf8a;
+    background: #f0faf5;
 }
 
 .slot-label {
@@ -142,7 +141,7 @@ body {
     align-items: center;
     justify-content: center;
     padding: 0 8px;
-    background: rgba(0,0,0,0.2);
+    background: rgba(0,0,0,0.04);
     border-right: 1px solid var(--border);
     font-size: 0.72rem;
     font-weight: 700;
